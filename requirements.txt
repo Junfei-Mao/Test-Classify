@@ -1,0 +1,15 @@
+# Core training and inference dependencies
+torch>=2.1.0
+transformers>=4.41.0
+datasets>=2.19.0
+accelerate>=0.33.0
+scikit-learn>=1.3.0
+pandas>=1.5.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Flask demo application
+flask>=3.0.0
+
+# Optional notes:
+# - LLM_classify.py additionally depends on unsloth, trl, wandb and a compatible GPU environment.
